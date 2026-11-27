@@ -59,7 +59,7 @@ HOST=127.0.0.1 PORT=5173 VITE_API_BASE_URL=http://127.0.0.1:8000 npm start
 
 See `.env.example`:
 
-- `VITE_API_BASE_URL` / `API_BASE_URL` / `REACT_APP_API_BASE_URL` — API base URL used by the UI
+- `VITE_API_URL` / `VITE_API_BASE_URL` / `API_BASE_URL` / `REACT_APP_API_BASE_URL` — API base URL used by the UI
 - `HOST`, `PORT` — Dev server host and port for `npm start`
 - `UI_BASE_URL` / `BASE_URL` — Target URL for Playwright tests
 - `PLAYWRIGHT_JSON_OUTPUT_FILE` — Output path for Playwright JSON test report

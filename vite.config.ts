@@ -6,9 +6,11 @@ const parsedPort = Number(process.env.PORT);
 const port = Number.isFinite(parsedPort) && parsedPort > 0 ? parsedPort : 5173;
 
 const resolvedApiBaseUrl = (
+  process.env.VITE_API_URL ||
   process.env.VITE_API_BASE_URL ||
   process.env.API_BASE_URL ||
   process.env.REACT_APP_API_BASE_URL ||
+  process.env.API_URL ||
   'http://127.0.0.1:8000'
 ).replace(/\/+$/, '');
 
