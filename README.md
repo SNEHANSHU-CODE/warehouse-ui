@@ -6,10 +6,10 @@ Full-stack 5×5 automated shuttle Warehouse Management System built with **React
 
 - **Design & Engineering Decisions:** [DESIGN.md](./DESIGN.md)
 - **AI Usage & Verification Summary:** [AI_USAGE.md](./AI_USAGE.md)
-- **Backend Setup README:** See `README.md` in the companion `warehouse-api` repository
-- **Repositories & Hosted URLs:** *(Update with your published URLs before submission)*
-  - UI Repository: `<your-public-github-ui-repo-url>`
-  - API Repository: `<your-public-github-api-repo-url>`
+- **Backend Setup README:** [warehouse-api README](https://github.com/SNEHANSHU-CODE/warehouse-api#readme)
+- **Repositories & Hosted URLs:**
+  - UI Repository: https://github.com/SNEHANSHU-CODE/warehouse-ui
+  - API Repository: https://github.com/SNEHANSHU-CODE/warehouse-api
   - Hosted UI URL: `<your-hosted-ui-https-url>`
   - Browser Login URL: `<your-hosted-ui-https-url>/login`
   - Hosted API URL: `<your-hosted-api-https-url>`
