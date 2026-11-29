@@ -110,7 +110,8 @@ export function LoginPage() {
                 type="button"
                 className="password-toggle-btn"
                 onClick={() => setShowPassword((prev) => !prev)}
-                aria-label={showPassword ? 'Hide password' : 'Show password'}
+                aria-label={showPassword ? 'Hide input' : 'Show input'}
+                title={showPassword ? 'Hide password' : 'Show password'}
                 aria-pressed={showPassword}
                 data-testid="toggle-password-visibility"
               >
