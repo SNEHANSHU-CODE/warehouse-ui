@@ -726,25 +726,37 @@ a:focus-visible {
   }
 
   .floor-grid-table {
-    grid-template-columns: 20px repeat(5, minmax(0, 1fr));
-    gap: 0.3rem;
+    grid-template-columns: 18px repeat(5, minmax(0, 1fr));
+    gap: 0.25rem;
   }
 
   .grid-cell {
-    min-height: 68px;
-    padding: 0.32rem 0.25rem;
+    min-height: 66px;
+    padding: 0.28rem 0.22rem;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .cell-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.12rem;
   }
 
   .cell-code {
-    font-size: 0.78rem;
+    font-size: 0.75rem;
+    line-height: 1.1;
   }
 
   .cell-badge {
-    font-size: 0.52rem;
-    padding: 0.08rem 0.2rem;
+    font-size: 0.48rem;
+    padding: 0.06rem 0.18rem;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .cell-sub {
-    font-size: 0.62rem;
+    font-size: 0.58rem;
   }
 }

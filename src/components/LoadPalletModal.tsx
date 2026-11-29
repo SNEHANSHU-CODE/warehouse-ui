@@ -40,7 +40,9 @@ export function LoadPalletModal({
         ? defaultLocationCode
         : freeLocations[0]?.code ?? '';
     setLocationCode(preferred);
-  }, [isOpen, defaultLocationCode, freeLocations]);
+    // Intentionally depend only on isOpen so background 3s polling does not wipe user input.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isOpen]);
 
   if (!isOpen) return null;
 
