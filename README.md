@@ -10,9 +10,9 @@ Full-stack 5×5 automated shuttle Warehouse Management System built with **React
 - **Repositories & Hosted URLs:**
   - UI Repository: https://github.com/SNEHANSHU-CODE/warehouse-ui
   - API Repository: https://github.com/SNEHANSHU-CODE/warehouse-api
-  - Hosted UI URL: `<your-hosted-ui-https-url>`
-  - Browser Login URL: `<your-hosted-ui-https-url>/login`
-  - Hosted API URL: `<your-hosted-api-https-url>`
+  - Hosted UI URL: https://warehouse-ui-tau.vercel.app
+  - Browser Login URL: https://warehouse-ui-tau.vercel.app/login
+  - Hosted API URL: https://warehouse-api-rox7.onrender.com
 
 ## Supported Runtimes
 
